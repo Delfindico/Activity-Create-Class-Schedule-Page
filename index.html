@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My College Grades</title>
+  <style>
+    body {
+      background-color: lightblue; /* <-- Change this color to any you like */
+    }
+    .passed {
+      background-color: lightgreen;
+      font-weight: bold;
+    }
+    .failed {
+      background-color: pink;
+      font-weight: bold;
+    }
+    .average {
+      background-color: lightyellow;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>My College Grade Table</h1>
+    <p>IT Student – Cordova Public College</p>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <h2>Ordered List: Study Routine</h2>
+    <ol>
+      <li>Read the lesson</li>
+      <li>Highlight important points</li>
+      <li>Practice exercises</li>
+      <li>Review with classmates</li>
+    </ol>
+
+    <h2>Unordered List: Subjects</h2>
+    <ul>
+      <li>Programming 2</li>
+      <li>Basic Electronics</li>
+      <li>NSTP 2</li>
+      <li>Discrete Purposive Communication</li>
+      <li>Web Development</li>
+    </ul>
+
+    <h2>Structured Table: My Grades</h2>
+    <table border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Subjects</th>
+          <th>Grades</th>
+          <th>Evaluation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="5">Delfin O. Dico</td>
+          <td>Programming 2</td>
+          <td>2.5</td>
+          <td class="passed">Passed</td>
+        </tr>
+        <tr>
+          <td>Basic Electronics</td>
+          <td>2.8</td>
+          <td class="passed">Passed</td>
+        </tr>
+        <tr>
+          <td>NSTP 2</td>
+          <td>2.9</td>
+          <td class="failed">Failed</td>
+        </tr>
+        <tr>
+          <td>Discrete</td>
+          <td>2.2</td>
+          <td class="passed">Passed</td>
+        </tr>
+        <tr>
+          <td>Web Development</td>
+          <td>1.9</td>
+          <td class="passed">Passed</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2"><strong>Overall Average Grade</strong></td>
+          <td>2.48</td>
+          <td class="average">Passed</td>
+        </tr>
+      </tfoot>
+    </table>
+  </main>
+
+</body>
+</html>
